@@ -63,7 +63,7 @@
 
 - #18 第三：越跌越补的故事扎实、规则清晰，但结尾 "the number doesn't move when the price does" 是流程规则而非信物，准则 5 弱于前两者；题材（摊平成本）在 1685 条场子里亦属常见。
 - #1 vs #4：两者都是 "不可撤销的失误"，代价都具体。准则 3：收据助记词（十二词随油渍 gone、一年积蓄）比错发地址更不可复制、画面更强；准则 5：#1 结尾 "Before you check the price, check the safe." 既是叮嘱又是全信回扣——正是甲方要的 "leave the future self something to hold on to"，#4 的 "Slow is the price of keeping what's yours." 亦佳但稍逊一筹。
-- **冠军：#1**；亚军：#4；季军：#5。
+- **冠军：#1**；亚军：#4；季军：#18。
 
 ## 冠军全文（脚本实测：292 字符 / 294 字节 / 56 词 / 约 6 句 / 3 行）
 
